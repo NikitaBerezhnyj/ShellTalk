@@ -1,0 +1,8 @@
+@import url("../colors.css");
+
+.chat-history-container {
+    width: 100%;
+    height: calc(100dvh - 126px);
+    overflow-y: scroll;
+    padding: 0 24px;
+}

@@ -1,0 +1,87 @@
+/* @import url("../colors.css");
+
+.command-suggestions {
+    position: absolute;
+    bottom: 60px;
+    left: 20px;
+    width: calc(100% - 40px);
+    background-color: var(--dark-gray);
+    border: 2px solid var(--green);
+    border-radius: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.command-suggestion {
+    padding: 10px;
+    font-size: 16px;
+    color: var(--white);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.command-suggestion:hover {
+    background-color: var(--green);
+    color: var(--dark-gray);
+}
+
+.command-suggestion:active {
+    background-color: var(--light-gray);
+}
+
+.command-suggestions::-webkit-scrollbar {
+    width: 8px;
+}
+
+.command-suggestions::-webkit-scrollbar-thumb {
+    background-color: var(--green);
+    border-radius: 4px;
+}
+
+.command-suggestions::-webkit-scrollbar-track {
+    background-color: var(--dark-gray);
+} */
+
+@import url("../colors.css");
+
+.command-suggestions {
+    margin-bottom: 10px;
+    background-color: var(--dark-gray);
+    border: 2px solid var(--green);
+    border-radius: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.command-suggestion {
+    padding: 10px;
+    font-size: 16px;
+    color: var(--white);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.command-suggestion:hover {
+    background-color: var(--green);
+    color: var(--dark-gray);
+}
+
+.command-suggestion:active {
+    background-color: var(--light-gray);
+}
+
+.command-suggestions::-webkit-scrollbar {
+    width: 8px;
+}
+
+.command-suggestions::-webkit-scrollbar-thumb {
+    background-color: var(--green);
+    border-radius: 4px;
+}
+
+.command-suggestions::-webkit-scrollbar-track {
+    background-color: var(--dark-gray);
+}

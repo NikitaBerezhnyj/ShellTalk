@@ -1,0 +1,24 @@
+@import url("../colors.css");
+
+.to-bottom-btn {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    font-size: 1.25rem;
+    transition: all 0.5s ease;
+}
+
+.to-bottom-btn:hover {
+    background-color: var(--light-gray);
+    color: var(--green);
+}

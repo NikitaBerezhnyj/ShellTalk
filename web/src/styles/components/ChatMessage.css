@@ -1,0 +1,21 @@
+@import url("../colors.css");
+
+.chat-message-wrap {
+    /* background-color: var(); */
+}
+
+.chat-message-container {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+}
+
+.chat-message-username {
+    color: var(--green);
+    margin-right: 8px;
+}
+
+.chat-message-message {
+    color: var(--white);
+    max-width: calc(100% - 24px);
+}

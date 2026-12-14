@@ -1,0 +1,52 @@
+@import url("./colors.css");
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100vh;
+    width: 100%;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--green);
+    font-family: "Courier New", Courier, monospace;
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Courier New", Courier, monospace;
+}
+
+a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--white);
+}
+
+input,
+button {
+    font-family: "Courier New", Courier, monospace;
+}
+
+input,
+button {
+    border-radius: 5px;
+}
+
+button {
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}

@@ -1,0 +1,36 @@
+@import url("../colors.css");
+
+.header-container {
+  /* height: 25px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--dark-gray);
+  color: var(--white);
+  padding: 10px 20px;
+  border-bottom: 2px solid var(--light-gray);
+}
+
+.header-container h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--green);
+}
+
+.header-container div:last-child {
+  display: flex;
+  align-items: center;
+}
+
+.header-container svg {
+  font-size: 2rem;
+  color: var(--white);
+  transition: color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.header-container svg:hover {
+  color: var(--green);
+  transform: scale(1.1);
+}

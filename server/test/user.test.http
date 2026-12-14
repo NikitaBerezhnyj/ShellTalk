@@ -1,0 +1,36 @@
+@apiURL = http://localhost:5000/api
+
+### Реєстрація
+POST {{apiURL}}/register
+Content-Type: application/json
+
+{
+    "username": "NikName",
+    "email": "user@example.com",
+    "password": "Example_password_1"
+}
+
+### Вхід в систему
+POST {{apiURL}}/login
+Content-Type: application/json
+
+{
+    "email": "user@example.com",
+    "password": "Example_password_1"
+}
+
+### Отримання даних користувача по username
+GET {{apiURL}}/user/NikName
+
+### Оновлення даних користувача
+PUT {{apiURL}}/user/6760aa889ff4523262f3bb9b
+Content-Type: application/json
+
+{
+    "username": "NewNikName",
+    "email": "user@example.com",
+    "password": "Example_password_1"
+}
+
+### Видалення користувача
+DELETE {{apiURL}}/user/6760aa889ff4523262f3bb9b

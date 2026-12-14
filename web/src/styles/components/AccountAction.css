@@ -1,0 +1,13 @@
+@import url("../colors.css");
+
+.account-action-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}

@@ -1,0 +1,19 @@
+@apiURL = http://localhost:5000/api
+
+### Отримання останніх повідомлень з бази даних 
+GET {{apiURL}}/messages
+
+### Отримання 25 останніх повідомлень з бази даних 
+GET {{apiURL}}/messages?limit=25
+
+### Отримання всіх повідомлень з бази даних 
+GET {{apiURL}}/messages?limit=all
+
+### Отримання кількість активних користувачів
+GET {{apiURL}}/active
+
+### Отримання кількість активних користувачів та їх username
+GET {{apiURL}}/active?flag=all
+
+### Отримання статусу активності окремого користувача
+GET {{apiURL}}/active?flag=NikName
